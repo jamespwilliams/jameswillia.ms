@@ -46,7 +46,7 @@ Let's study a simple Go flake from the set of templates at
 <https://github.com/NixOS/templates>:
 
 ```
-$ nix flake init --template templates#go
+$ nix flake init --template templates#go-hello
 wrote: /home/jpw/line-by-line-flake/flake.nix
 wrote: /home/jpw/line-by-line-flake/go.mod
 wrote: /home/jpw/line-by-line-flake/flake.lock
